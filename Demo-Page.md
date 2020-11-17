@@ -1,3 +1,3 @@
 Demo Page
 
-![Cat]([[]])
+![Go Cats!]([[VillanovaV.jpg]])
