@@ -1,3 +1,6 @@
 Demo Page
 
-![Go Cats!]([[VillanovaV.jpg]])
+![Go Cats!](VillanovaV.jpg)
+
+
+
